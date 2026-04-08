@@ -1,36 +1,53 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Interactive Wall Calendar Component
 
-## Getting Started
+A premium, highly interactive React/Next.js calendar component designed to emulate a physical wall calendar aesthetic. Built with Next.js 14, TypeScript, and Framer Motion.
 
-First, run the development server:
+## ✨ Features
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+- **Wall Calendar Aesthetic**: Features a physical-inspired design with a top hero image, diagonal wave overlays, and a detailed spiral binding.
+- **Monthly Hero Images**: unique, high-quality AI-generated hero images for all 12 months.
+- **Day Range Selector**: Interactive range selection with clear visual states for start, end, and in-between dates, including a hover preview.
+- **Integrated Notes Section**: A functional notes area with a lined-paper aesthetic, allowing per-date or per-range memos with local persistence.
+- **Seasonal Themes**: Dynamic color schemes that automatically transition based on the current season (Winter, Spring, Summer, Autumn).
+- **Page-Flip Animations**: Smooth 3D page-flip transitions between months using Framer Motion.
+- **Fully Responsive**: Flawless layout transitions from desktop (side-by-side) to mobile (stacked vertical).
+- **Dark Mode Support**: A polished dark theme accessible via a toggle in the UI.
+- **Holiday Markers**: Indicators for major US federal holidays with hover titles.
+- **State Persistence**: Monthly notes are persisted using `localStorage`.
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## 🛠 Tech Stack
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+- **Framework**: Next.js 14 (App Router)
+- **Language**: TypeScript
+- **Animations**: Framer Motion
+- **Styling**: Vanilla CSS (Custom Properties / Variables)
+- **Icons**: SVG (Inline)
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## 🚀 Getting Started
 
-## Learn More
+### Prerequisites
 
-To learn more about Next.js, take a look at the following resources:
+- Node.js 18.x or later
+- npm or yarn
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+### Installation
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+1. Install dependencies:
+   ```bash
+   npm install
+   ```
 
-## Deploy on Vercel
+2. Run the development server:
+   ```bash
+   npm run dev
+   ```
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+3. Open [http://localhost:3000](http://localhost:3000) in your browser.
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+## 📁 Project Structure
+
+- `src/components`: React components (`WallCalendar`, `HeroImage`, `CalendarGrid`, etc.)
+- `src/hooks`: Custom hooks for calendar logic (`useCalendar`), range selection (`useDateRange`), and notes management (`useNotes`).
+- `src/utils`: Utility functions for date math, holiday calculations, and theme definitions.
+- `src/types`: TypeScript interfaces.
+- `src/app/globals.css`: Comprehensive design system and responsive styles.
